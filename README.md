@@ -131,7 +131,7 @@ The analysis highlights which categories to expand, which products to promote, a
 ## 🚀 How to Run
 Clone the repo and import the dataset into MySQL:
 
-git clone https://github.com/yourusername/zeptosales-sql-analysis.git
+**git clone:** https://github.com/DSAIKIRANREDDY/SQL_EDA_Project2.git
 
 cd zeptosales-sql-analysis
 
@@ -154,6 +154,6 @@ to test the stored procedure.
 
 # 👨‍💻 Author: DASAPPAGARI SAI KIRAN REDDY
 
-**💼 LinkedIn:** [https://www.linkedin.com/in/dasappagari-sai-kiran-reddy/]
+**💼 LinkedIn:** https://www.linkedin.com/in/dasappagari-sai-kiran-reddy/
 
-**📊 GitHub:** [https://github.com/DSAIKIRANREDDY]
+**📊 GitHub:** https://github.com/DSAIKIRANREDDY
